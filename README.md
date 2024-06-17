@@ -7,7 +7,6 @@ Hi 👋, I'm Raphael.
 
 I'm learning about Web Development
 Living in Rio Grande do Norte, Brazil 🇧🇷.
-21 years old
 ```
 
 #### A little more about me
